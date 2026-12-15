@@ -1,0 +1,35 @@
+companies_in_universe: 500
+companies_used: 358
+skipped: {'no_10q_foreign_or_fund': 142}
+company_quarters: 5236
+quarters_with_202_release: 5221
+pct_quarters_with_202_release: 99.7
+pct_release_pre_market: 55.6
+pct_release_intraday: 2.2
+pct_release_after_close: 42.2
+pct_quarters_flagged_for_review: 7.5
+n_quarters_flagged_for_review: 391
+pct_reports_held_to_next_morning: 12.7
+pct_releases_8k_held_to_next_morning: 2.3
+n_quarters_multiple_202: 258
+n_quarters_no_202: 15
+flag_counts: {'report_held_to_next_morning': 666, 'multiple_202': 258, 'earlier_202_in_window': 252, '8k_held_to_next_morning': 122, 'intraday_release': 113, 'no_202_found': 15, 'release_after_report': 6, 'late_release_gt75d': 1}
+pct_report_date_proxy_wrong_day: 55.0
+median_calendar_days_release_to_report: 1
+pct_report_filed_same_day_as_release: 41.1
+pct_8k_date_proxy_wrong_day: 42.3
+pct_8k_date_proxy_wrong_day_after_close_only: 100.0
+when_8k_proxy_differs_median_abs_move_pct_event_day: 4.25
+when_8k_proxy_differs_median_abs_move_pct_proxy_day: 1.11
+when_8k_proxy_differs_n_with_prices: 2206
+when_report_proxy_differs_median_abs_move_pct_event_day: 3.56
+when_report_proxy_differs_median_abs_move_pct_proxy_day: 1.04
+when_report_proxy_differs_n_with_prices: 2869
+max_move_test_n: 5221
+pct_event_day_is_biggest_move_in_11_day_window: 54.8
+pct_8k_proxy_day_is_biggest_move: 32.0
+pct_report_proxy_day_is_biggest_move: 26.6
+pct_biggest_move_hit_clean_rows: 55.4
+pct_biggest_move_hit_flagged_rows: 47.6
+n_clean_rows_tested: 4845
+n_flagged_rows_tested: 376
